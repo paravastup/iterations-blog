@@ -1,0 +1,58 @@
+---
+title: "Why Iterations: Learning Through Building"
+date: "2026-03-26"
+category: "lessons-reflections"
+excerpt: "I have shipped over 30 projects across AI, mobile, enterprise, and open source. Each one taught me something the previous one could not. This blog is where I document those lessons."
+---
+
+I have shipped over 30 projects across AI, mobile, enterprise, and open source. Each one taught me something the previous one could not. This blog is where I document those lessons.
+
+The name "Iterations" is deliberate. In machine learning, a model improves through iterations of training. In software, we ship, learn, and ship again. Every project I have built is an iteration on the last -- a refinement of how I think about architecture, testing, user experience, and the craft of engineering itself.
+
+## What I Build
+
+My work spans a wide range, but the thread connecting it all is a bias toward shipping:
+
+**AI systems that run locally.** I built Tarvelo, a full-stack AI assistant where the AI is the interface. Desktop app in Python and React, gRPC communication, Ollama for local inference, voice transcription via Whisper, rich media processing, multi-device sync, and a bootable NixOS image. Over 1,500 tests. No cloud dependency.
+
+**Mobile companions.** A React Native app that syncs with the desktop AI through Supabase. Offline-first with SQLite caching, push notifications, voice and photo capture. Ten modules, each test-driven from day one.
+
+**Enterprise tools.** SAP ATP integrations, ABAP code generators, inventory systems. The kind of software that runs supply chains and rarely gets talked about at conferences, but teaches you more about reliability than any side project ever will.
+
+**Consumer apps.** Financial literacy for Indian students. A Panchangam calendar app in C for iOS. A meeting scheduler that rotates times fairly across global teams. A Flutter waste management app. Each one a different problem, a different stack, a different set of constraints.
+
+## Why Write About It
+
+Because the most valuable lessons in engineering are not in documentation. They are in the decisions you make at 2am when the architecture you chose three months ago is fighting you. They are in the moment you realize your test suite caught a regression that would have shipped to production. They are in the debugging session where you finally understand why gRPC streaming backpressure matters.
+
+These are the lessons I want to capture. Not tutorials that walk you through a happy path, but honest accounts of building real systems -- the trade-offs, the dead ends, and the moments where everything clicks.
+
+## What to Expect
+
+This blog will cover four areas:
+
+**LLM Patterns** -- Prompt engineering, RAG architectures, structured output parsing, agent loops, and production LLM integration. Not theory. Patterns I have shipped.
+
+**Local-First AI** -- On-device inference, edge ML, privacy-first architectures. How to build AI systems that work without an internet connection and without sending your data to someone else's server.
+
+**Full-Stack AI** -- End-to-end builds spanning React, gRPC, Python, Rust, and everything in between. The messy reality of integrating an AI backend with a production frontend.
+
+**Lessons and Reflections** -- Project retrospectives, architecture decisions I would make differently, and reflections on what it means to be an engineer who ships across every layer of the stack.
+
+## The Philosophy
+
+Every post on this blog will follow three rules:
+
+**Show, do not tell.** Code, architecture diagrams, test output, and real debugging sessions. If I cannot show it, I will not write about it.
+
+**Honesty over polish.** I will write about what did not work as much as what did. The failures are where the real learning lives.
+
+**Ship first, optimize later.** Just like the projects themselves. This blog exists because I hit publish, not because I spent six months designing the perfect content strategy.
+
+---
+
+If you build things, if you are curious about AI engineering beyond the hype, if you want to see what it actually looks like to ship 30+ projects across every layer of the stack -- welcome to Iterations.
+
+The first real technical post drops next week. We are starting with how I built a local-first AI assistant that runs entirely on commodity hardware, and why I chose gRPC over REST for the communication layer.
+
+*Let us iterate.*
